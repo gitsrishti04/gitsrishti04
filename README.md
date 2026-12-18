@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **khandelwalsrishti358@gmail.com**
 
-- 📄 Know about my experiences [YOUR_RESUME_LINK](https://drive.google.com/file/d/1BoUasbw31Xh7oL5qCB-iSTx8q4SASCWu/view?usp=drive_link)
+- 📄 Know about my experiences [RESUME_LINK](https://drive.google.com/file/d/1BoUasbw31Xh7oL5qCB-iSTx8q4SASCWu/view?usp=drive_link)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
